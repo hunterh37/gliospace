@@ -1,0 +1,468 @@
+{
+  "case": {
+    "label": "Dan",
+    "source": "https://www.openastrocytoma.com/",
+    "diagnosis": "Astrocytoma, IDH-mutant, CNS WHO grade 4, MGMT-methylated, right frontotemporal and insular",
+    "drivers": [
+      "IDH1 R132H",
+      "TP53 R273C (17p copy-neutral LOH)",
+      "ATRX c.662+2T>C"
+    ],
+    "absent": [
+      "CDKN2A/B deletion",
+      "1p/19q codeletion",
+      "TERT promoter",
+      "H3 K27M",
+      "EGFR mutation",
+      "+7/-10",
+      "HRD"
+    ],
+    "copy_number": {
+      "gain": [
+        "CCND2 amp ~3-4 copies (12p)"
+      ],
+      "loss": [
+        "3",
+        "8p",
+        "distal 9p",
+        "distal 10q",
+        "11",
+        "12q",
+        "distal 21q"
+      ]
+    },
+    "tmb_mut_per_mb": "0.7-1.14",
+    "msi": "stable",
+    "pdl1": "TPS 0%, CPS 0",
+    "ki67": "~15%",
+    "tumor_content": "66%",
+    "hla_class_i": [
+      "A*02:01",
+      "A*24:02",
+      "B*18:01",
+      "B*52:01",
+      "C*12:02",
+      "C*12:03"
+    ],
+    "hla_class_ii": [
+      "DRB1*07:01",
+      "DRB1*15:02",
+      "DQB1*02:02",
+      "DQB1*06:01",
+      "DPB1*04:01"
+    ],
+    "expression_flags": [
+      "HLA class I and TAP1 at 0-1st percentile of astrocytomas"
+    ],
+    "single_cell": {
+      "sequenced": 75930,
+      "after_doublets": 60575,
+      "tumor_cells": 37706,
+      "t_nk_fraction": "0.3%",
+      "states": {
+        "NPC-like": 32.5,
+        "OPC-like": 26.6,
+        "AC-like": 25.3,
+        "MES-like": 9.6,
+        "dividing": 6.0
+      }
+    },
+    "bulk_immune": {
+      "NK": "7.7%",
+      "CD8": "<0.5%"
+    },
+    "vaccine": {
+      "provider": "CeGaT",
+      "peptides": 18,
+      "class_i": 10,
+      "class_ii": 8,
+      "doses": 13,
+      "targets": [
+        "IDH1 R132H",
+        "TP53 R273C",
+        "PPP2R2B",
+        "RFC1",
+        "AGTPBP1",
+        "MT-ND4",
+        "ALS2",
+        "BCL11A",
+        "CFAP418",
+        "WNK2",
+        "NKD1"
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "date": "2023-12-28",
+      "lane": "surgery",
+      "label": "Subtotal resection"
+    },
+    {
+      "date": "2024",
+      "lane": "chemoradiation",
+      "label": "60 Gy / 30 fractions with temozolomide; start date not public"
+    },
+    {
+      "date": null,
+      "lane": "temozolomide",
+      "label": "10 adjuvant cycles; dates not public"
+    },
+    {
+      "date": null,
+      "lane": "ivosidenib",
+      "label": "500 mg daily; start date not public"
+    },
+    {
+      "date": "2025-07-25",
+      "end": "2025-08-12",
+      "lane": "ivosidenib",
+      "label": "Held"
+    },
+    {
+      "date": null,
+      "lane": "ttfields",
+      "label": "Optune, 92-94% wear; start date not public"
+    },
+    {
+      "date": "2025-01-21",
+      "lane": "other",
+      "label": "Thyroidectomy (papillary thyroid carcinoma, BRAF V600E)"
+    },
+    {
+      "date": "2025-04-03",
+      "lane": "vaccine",
+      "label": "Dose 2 (approximate)"
+    },
+    {
+      "date": "2025-07-23",
+      "lane": "vaccine",
+      "label": "Dose 7"
+    },
+    {
+      "date": "2026-01-19",
+      "lane": "vaccine",
+      "label": "Dose 10"
+    },
+    {
+      "date": "2026-10-20",
+      "lane": "vaccine",
+      "label": "Dose 13"
+    },
+    {
+      "date": "2026-10",
+      "lane": "pembrolizumab",
+      "label": "200 mg q3w; October 2026 draw was the first on pembrolizumab"
+    },
+    {
+      "date": "2026-11-04",
+      "lane": "mri",
+      "label": "No progression"
+    }
+  ],
+  "site_questions": [
+    {
+      "id": "Q01",
+      "text": "What has treatment changed, and what should be watched for"
+    },
+    {
+      "id": "Q02",
+      "text": "Where does the tumor sit among IDH-mutant astrocytomas (TCGA, GLASS, CGGA)"
+    },
+    {
+      "id": "Q03",
+      "text": "Why is the tumor immune-cold"
+    },
+    {
+      "id": "Q04",
+      "text": "What is the remaining 2023 tissue worth spending on"
+    },
+    {
+      "id": "Q05",
+      "text": "Two RNA profiles differ up to 47-fold on drug-target genes"
+    },
+    {
+      "id": "Q06",
+      "text": "Copy-number calls differ by tissue block (B3 vs B4)"
+    },
+    {
+      "id": "Q07",
+      "text": "Bulk and single-cell RNA disagree on immune cell proportions"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H001",
+      "title": "Class I loss is not explained by a genetic lesion",
+      "question": "Q03",
+      "claim": "No loss of heterozygosity or damaging variant at HLA-A/B/C, TAP1, TAP2, B2M, NLRC5 or JAK1/JAK2 accounts for class I and TAP1 expression at the 0-1st percentile.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "karyotype",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H002",
+      "title": "Class I expression depends on tumor cell state",
+      "question": "Q03",
+      "claim": "HLA-A/B/C, B2M and TAP1 are lower in NPC-like and OPC-like tumor cells than in MES-like and AC-like cells.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "cells3d",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H003",
+      "title": "State dependence of class I replicates in public IDH-mutant astrocytoma single-cell data",
+      "question": "Q03",
+      "claim": "In public IDH-mutant astrocytoma scRNA-seq, class I antigen-presentation score is lower in stem or progenitor-like malignant cells than in differentiated or mesenchymal-like cells.",
+      "track": "public",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "cells3d",
+      "prediction": "",
+      "kill_criterion": "",
+      "summary": "",
+      "effect": "",
+      "uncertainty": "",
+      "controls": [],
+      "replication": "",
+      "unmet": [
+        "status is proposed"
+      ],
+      "citations": [],
+      "reviews": [],
+      "artifacts": []
+    },
+    {
+      "id": "H004",
+      "title": "Peptide visibility chain has a break before the tumor for most class I peptides",
+      "question": "Q03",
+      "claim": "For at least 6 of the 10 class I peptides, one of these links fails: clonal in both blocks, RNA expressed, predicted binder to a retained allele, target cell state expresses class I.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "chain",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H005",
+      "title": "The CD4 route is open",
+      "question": "Q03",
+      "claim": "Myeloid cells in the tumor express HLA-DR, CD74 and CIITA, and class II peptides show T cell responses at least as often as class I peptides across the four draws.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "chain",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H006",
+      "title": "Bulk NK estimate of 7.7% is a neural-lineage artifact",
+      "question": "Q07",
+      "claim": "The genes that drive the bulk NK score are expressed by malignant NPC-like or OPC-like cells in the single-cell data, and removing them drops the NK estimate below 1%.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "cells3d",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H007",
+      "title": "NK deconvolution scores track neural-progenitor signatures across TCGA IDH-mutant astrocytomas",
+      "question": "Q07",
+      "claim": "Across TCGA IDH-mutant, 1p/19q-intact gliomas, NK-signature scores correlate positively with NPC-like and OPC-like signature scores after adjusting for purity.",
+      "track": "public",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "",
+      "prediction": "",
+      "kill_criterion": "",
+      "summary": "",
+      "effect": "",
+      "uncertainty": "",
+      "controls": [],
+      "replication": "",
+      "unmet": [
+        "status is proposed"
+      ],
+      "citations": [],
+      "reviews": [],
+      "artifacts": []
+    },
+    {
+      "id": "H008",
+      "title": "Low class I in IDH-mutant astrocytoma follows cell-state composition and methylation, not copy loss",
+      "question": "Q02",
+      "claim": "In TCGA and GLASS IDH-mutant astrocytomas, class I score is predicted by state-signature scores and HLA promoter methylation, and 6p copy loss explains a minority of low-class-I tumors.",
+      "track": "public",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "",
+      "prediction": "",
+      "kill_criterion": "",
+      "summary": "",
+      "effect": "",
+      "uncertainty": "",
+      "controls": [],
+      "replication": "",
+      "unmet": [
+        "status is proposed"
+      ],
+      "citations": [],
+      "reviews": [],
+      "artifacts": []
+    },
+    {
+      "id": "H009",
+      "title": "Vaccine responses change at treatment boundaries",
+      "question": "Q01",
+      "claim": "Response magnitude differs between draws before and after pembrolizumab start, and priming doses given without dexamethasone and with lymphocyte counts in range precede the responding draws.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "timeline",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H010",
+      "title": "Lesion boundary velocity is within measurement noise since chemoradiation",
+      "question": "Q01",
+      "claim": "Per-interval FLAIR surface velocity stays inside the segmentation-disagreement band for every interval after the post-radiation baseline.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "scan",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H011",
+      "title": "No temozolomide hypermutation signal in serial liquid biopsies",
+      "question": "Q01",
+      "claim": "Serial liquid biopsies show no mismatch-repair gene variants and no rise in C>T at CpC/CpT contexts.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "timeline",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H012",
+      "title": "The 47-fold RNA disagreement is technical",
+      "question": "Q05",
+      "claim": "For genes discordant over 10-fold between the two labs, single-cell pseudobulk agrees with one lab systematically, and discordance is predicted by gene length, GC content or probe design.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H013",
+      "title": "Block-specific copy-number calls reflect subclones seen in single cells",
+      "question": "Q06",
+      "claim": "Copy-number events called in only one block appear in a subset of malignant cells by expression-inferred CNV.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "karyotype",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H014",
+      "title": "STING1 is off in tumor cells and on in myeloid cells",
+      "question": "Q03",
+      "claim": "STING1 and CGAS detection rate in malignant cells is under one fifth of the rate in myeloid cells.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "cells3d",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H015",
+      "title": "Distal 9p loss includes JAK2 and CD274",
+      "question": "Q03",
+      "claim": "The distal 9p loss segment covers 9p24.1 (JAK2, CD274, PDCD1LG2).",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "karyotype",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H016",
+      "title": "Tumor cells express ketolysis enzymes",
+      "question": "",
+      "claim": "OXCT1, BDH1 and ACAT1 are detected in malignant cells at rates comparable to normal glia in the same sample.",
+      "track": "dan",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "cells3d",
+      "prediction": "",
+      "kill_criterion": ""
+    },
+    {
+      "id": "H017",
+      "title": "CellGemma reproduces known responses before it is used on this tumor",
+      "question": "",
+      "claim": "CellGemma predicts interferon-gamma induction of class I genes in glioma-lineage cells with the correct sign for at least 80% of HLA-A/B/C, B2M, TAP1, PSMB8, PSMB9.",
+      "track": "public",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "",
+      "prediction": "",
+      "kill_criterion": "",
+      "summary": "",
+      "effect": "",
+      "uncertainty": "",
+      "controls": [],
+      "replication": "",
+      "unmet": [
+        "status is proposed"
+      ],
+      "citations": [],
+      "reviews": [],
+      "artifacts": []
+    },
+    {
+      "id": "H018",
+      "title": "One stained section answers the tissue question",
+      "question": "Q04",
+      "claim": "A multiplex stain for HLA-ABC, B2M, HLA-DR, CD8 and CD4 on one section resolves more open ledger items per unit of tissue than a methylation array or further RNA sequencing.",
+      "track": "public",
+      "status": "proposed",
+      "tier": "lead",
+      "viz": "",
+      "prediction": "",
+      "kill_criterion": "",
+      "summary": "",
+      "effect": "",
+      "uncertainty": "",
+      "controls": [],
+      "replication": "",
+      "unmet": [
+        "status is proposed"
+      ],
+      "citations": [],
+      "reviews": [],
+      "artifacts": []
+    }
+  ],
+  "bundle_mode": "public",
+  "generated_at": "2026-12-06T20:14:12.443295+00:00"
+}

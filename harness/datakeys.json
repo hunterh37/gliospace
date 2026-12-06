@@ -1,0 +1,17 @@
+{
+  "none": [],
+  "dan:readme": ["data/dan/**/README.md", "data/dan/**/DATA_NOTES.md"],
+  "dan:mri": ["data/dan/**/*.nii.gz", "data/dan/**/*.nii"],
+  "dan:scrna": ["data/dan/**/*.h5", "data/dan/**/*.h5ad", "data/dan/**/*.mtx", "data/dan/**/*.mtx.gz"],
+  "dan:exome": ["data/dan/**/*.vcf", "data/dan/**/*.vcf.gz", "data/dan/**/*.maf"],
+  "dan:reads": ["data/dan/**/*.bam", "data/dan/**/*.fastq.gz"],
+  "dan:bulk_rna": ["data/dan/**/*[Rr][Nn][Aa]*.csv", "data/dan/**/*[Rr][Nn][Aa]*.xlsx", "data/dan/**/*[Rr][Nn][Aa]*.tsv"],
+  "dan:vaccine": ["data/dan/**/*[Ii]mmun*", "data/dan/**/*[Pp]eptide*", "data/dan/**/*[Vv]accine*"],
+  "dan:timeline": ["data/dan/**/*[Tt]imeline*.csv"],
+  "dan:ctdna": ["data/dan/**/*ctDNA*", "data/dan/**/*ctdna*", "data/dan/**/*[Ll]iquid*"],
+  "dan:notes": ["data/dan/**/*.jsonl"],
+  "public:tcga": ["data/public/tcga/*"],
+  "public:glass": ["data/public/glass/*"],
+  "public:scrna_idh": ["data/public/scrna_idh/*"],
+  "public:cellgemma": ["data/public/cellgemma/*"]
+}

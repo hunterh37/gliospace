@@ -1,0 +1,25 @@
+[project]
+name = "openastro"
+version = "0.1.0"
+description = "Research harness for one open patient case"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy",
+  "scipy",
+  "pandas",
+  "matplotlib",
+  "statsmodels",
+  "scikit-learn",
+  "scikit-image",
+  "nibabel",
+  "scanpy",
+  "anndata",
+  "umap-learn",
+  "h5py",
+  "openpyxl",
+  "pysam",
+  "gdown",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,43 @@
+{
+  "case": {
+    "label": "Dan",
+    "source": "https://www.openastrocytoma.com/",
+    "diagnosis": "Astrocytoma, IDH-mutant, CNS WHO grade 4, MGMT-methylated, right frontotemporal and insular",
+    "drivers": ["IDH1 R132H", "TP53 R273C (17p copy-neutral LOH)", "ATRX c.662+2T>C"],
+    "absent": ["CDKN2A/B deletion", "1p/19q codeletion", "TERT promoter", "H3 K27M", "EGFR mutation", "+7/-10", "HRD"],
+    "copy_number": {"gain": ["CCND2 amp ~3-4 copies (12p)"], "loss": ["3", "8p", "distal 9p", "distal 10q", "11", "12q", "distal 21q"]},
+    "tmb_mut_per_mb": "0.7-1.14", "msi": "stable", "pdl1": "TPS 0%, CPS 0", "ki67": "~15%", "tumor_content": "66%",
+    "hla_class_i": ["A*02:01", "A*24:02", "B*18:01", "B*52:01", "C*12:02", "C*12:03"],
+    "hla_class_ii": ["DRB1*07:01", "DRB1*15:02", "DQB1*02:02", "DQB1*06:01", "DPB1*04:01"],
+    "expression_flags": ["HLA class I and TAP1 at 0-1st percentile of astrocytomas"],
+    "single_cell": {"sequenced": 75930, "after_doublets": 60575, "tumor_cells": 37706, "t_nk_fraction": "0.3%",
+      "states": {"NPC-like": 32.5, "OPC-like": 26.6, "AC-like": 25.3, "MES-like": 9.6, "dividing": 6.0}},
+    "bulk_immune": {"NK": "7.7%", "CD8": "<0.5%"},
+    "vaccine": {"provider": "CeGaT", "peptides": 18, "class_i": 10, "class_ii": 8, "doses": 13,
+      "targets": ["IDH1 R132H", "TP53 R273C", "PPP2R2B", "RFC1", "AGTPBP1", "MT-ND4", "ALS2", "BCL11A", "CFAP418", "WNK2", "NKD1"]}
+  },
+  "timeline": [
+    {"date": "2023-12-28", "lane": "surgery", "label": "Subtotal resection"},
+    {"date": "2024", "lane": "chemoradiation", "label": "60 Gy / 30 fractions with temozolomide; start date not public"},
+    {"date": null, "lane": "temozolomide", "label": "10 adjuvant cycles; dates not public"},
+    {"date": null, "lane": "ivosidenib", "label": "500 mg daily; start date not public"},
+    {"date": "2025-07-25", "end": "2025-08-12", "lane": "ivosidenib", "label": "Held"},
+    {"date": null, "lane": "ttfields", "label": "Optune, 92-94% wear; start date not public"},
+    {"date": "2025-01-21", "lane": "other", "label": "Thyroidectomy (papillary thyroid carcinoma, BRAF V600E)"},
+    {"date": "2025-04-03", "lane": "vaccine", "label": "Dose 2 (approximate)"},
+    {"date": "2025-07-23", "lane": "vaccine", "label": "Dose 7"},
+    {"date": "2026-01-19", "lane": "vaccine", "label": "Dose 10"},
+    {"date": "2026-10-20", "lane": "vaccine", "label": "Dose 13"},
+    {"date": "2026-10", "lane": "pembrolizumab", "label": "200 mg q3w; October 2026 draw was the first on pembrolizumab"},
+    {"date": "2026-11-04", "lane": "mri", "label": "No progression"}
+  ],
+  "site_questions": [
+    {"id": "Q01", "text": "What has treatment changed, and what should be watched for"},
+    {"id": "Q02", "text": "Where does the tumor sit among IDH-mutant astrocytomas (TCGA, GLASS, CGGA)"},
+    {"id": "Q03", "text": "Why is the tumor immune-cold"},
+    {"id": "Q04", "text": "What is the remaining 2023 tissue worth spending on"},
+    {"id": "Q05", "text": "Two RNA profiles differ up to 47-fold on drug-target genes"},
+    {"id": "Q06", "text": "Copy-number calls differ by tissue block (B3 vs B4)"},
+    {"id": "Q07", "text": "Bulk and single-cell RNA disagree on immune cell proportions"}
+  ]
+}
